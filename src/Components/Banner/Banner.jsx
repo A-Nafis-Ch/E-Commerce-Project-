@@ -1,6 +1,7 @@
 import React from 'react'
 import BannerImg from "../../assets/4547829.jpg"
 import {GrSecure} from "react-icons/gr"
+import { IoFastFood } from 'react-icons/io5'
 // import {IoFastFood} from "react-icons/ios"
 // import {GiFoodTruck} from "react-icons/gi"
 
@@ -20,6 +21,9 @@ const Banner = () => {
                     <div data-aos="fade-up" className='flex items-center gap-4'>
                         <GrSecure className='text-4xl h-12 w-12 shadow-sm p-4 rounded-full bg-violet-100 dark:bg-violet-400'/>
                         <p>Quality Products</p>
+                    </div>
+                    <div data-aos="fade-up" className='flex items-center gap-4'>
+                        <IoFastFood className='text-4xl' />
                     </div>
                 </div>
             </div>
